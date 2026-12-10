@@ -1,0 +1,18 @@
+{
+  "name": "week-3-conversation-memory",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Week 3 AI Engineering Assignments (Conversation Memory, Multi-Chat UI, MongoDB Persistence)",
+  "scripts": {
+    "start:01": "node 01-memory-enabled-tutor/index.js",
+    "start:03": "node 03-persistent-conversation-memory/server.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.42",
+    "@langchain/google-genai": "^0.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
