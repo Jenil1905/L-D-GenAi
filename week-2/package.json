@@ -1,0 +1,17 @@
+{
+  "name": "week-2-mern-ai",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Week 2 AI Engineering Assignments (MERN + LangChain Gemini)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.42",
+    "@langchain/google-genai": "^0.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
